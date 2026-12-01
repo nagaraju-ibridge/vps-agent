@@ -1,0 +1,353 @@
+/* Typography (heading) */
+  @font-face {
+  font-family: Arapey;
+  font-weight: 400;
+  font-style: normal;
+  font-display: fallback;
+  src: url("/assets/fonts/arapey/arapey_n4.f34340ab9c56baa7f8accf674e253407b725d12c.woff2") format("woff2"),
+       url("/assets/fonts/arapey/arapey_n4.003d1426f62522643e43e1d3072a2e7d1ab78130.woff2") format("woff");
+}
+
+@font-face {
+  font-family: Arapey;
+  font-weight: 400;
+  font-style: italic;
+  font-display: fallback;
+  src: url("/assets/fonts/arapey/arapey_i4.ad247a0e8f08ff5e0ae323e76dcd32a177cc1ff2.woff2") format("woff2"),
+       url("/assets/fonts/arapey/arapey_i4.82d96a9fb4e68810c9dda6c6733ec9fc812fc1dd.woff2") format("woff");
+}
+
+/* Typography (body) */
+  @font-face {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: normal;
+  font-display: fallback;
+  src: url("/assets/fonts/roboto/roboto_n4.2019d890f07b1852f56ce63ba45b2db45d852cba.woff2") format("woff2"),
+       url("/assets/fonts/roboto/roboto_n4.238690e0007583582327135619c5f7971652fa9d.woff2") format("woff");
+}
+
+@font-face {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: italic;
+  font-display: fallback;
+  src: url("/assets/fonts/roboto/roboto_i4.57ce898ccda22ee84f49e6b57ae302250655e2d4.woff2") format("woff2"),
+       url("/assets/fonts/roboto/roboto_i4.b21f3bd061cbcb83b824ae8c7671a82587b264bf.woff2") format("woff");
+}
+
+@font-face {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: normal;
+  font-display: fallback;
+  src: url("/assets/fonts/roboto/roboto_n7.f38007a10afbbde8976c4056bfe890710d51dec2.woff2") format("woff2"),
+       url("/assets/fonts/roboto/roboto_n7.94bfdd3e80c7be00e128703d245c207769d763f9.woff2") format("woff");
+}
+
+@font-face {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: italic;
+  font-display: fallback;
+  src: url("/assets/fonts/roboto/roboto_i7.7ccaf9410746f2c53340607c42c43f90a9005937.woff2") format("woff2"),
+       url("/assets/fonts/roboto/roboto_i7.49ec21cdd7148292bffea74c62c0df6e93551516.woff2") format("woff");
+}
+
+:root {
+    /* Container */
+    --container-max-width: 100%;
+    --container-xxs-max-width: 27.5rem; /* 440px */
+    --container-xs-max-width: 42.5rem; /* 680px */
+    --container-sm-max-width: 61.25rem; /* 980px */
+    --container-md-max-width: 71.875rem; /* 1150px */
+    --container-lg-max-width: 78.75rem; /* 1260px */
+    --container-xl-max-width: 85rem; /* 1360px */
+    --container-gutter: 1.25rem;
+
+    --section-vertical-spacing: 2.5rem;
+    --section-vertical-spacing-tight:2.5rem;
+
+    --section-stack-gap:2.25rem;
+    --section-stack-gap-tight:2.25rem;
+
+    /* Form settings */
+    --form-gap: 1.25rem; /* Gap between fieldset and submit button */
+    --fieldset-gap: 1rem; /* Gap between each form input within a fieldset */
+    --form-control-gap: 0.625rem; /* Gap between input and label (ignored for floating label) */
+    --checkbox-control-gap: 0.75rem; /* Horizontal gap between checkbox and its associated label */
+    --input-padding-block: 0.65rem; /* Vertical padding for input, textarea and native select */
+    --input-padding-inline: 0.8rem; /* Horizontal padding for input, textarea and native select */
+    --checkbox-size: 0.875rem; /* Size (width and height) for checkbox */
+
+    /* Other sizes */
+    --sticky-area-height: calc(var(--announcement-bar-is-sticky, 0) * var(--announcement-bar-height, 0px) + var(--header-is-sticky, 0) * var(--header-is-visible, 1) * var(--header-height, 0px));
+
+    /* RTL support */
+    --transform-logical-flip: 1;
+    --transform-origin-start: left;
+    --transform-origin-end: right;
+
+    /**
+     * ---------------------------------------------------------------------
+     * TYPOGRAPHY
+     * ---------------------------------------------------------------------
+     */
+
+    /* Font properties */
+    --heading-font-family: Arapey, serif;
+    --heading-font-weight: 400;
+    --heading-font-style: normal;
+    --heading-text-transform: normal;
+    --heading-letter-spacing: 0.0em;
+    --text-font-family: Roboto, sans-serif;
+    --text-font-weight: 400;
+    --text-font-style: normal;
+    --text-letter-spacing: 0.0em;
+    --button-font: var(--text-font-style) var(--text-font-weight) var(--text-sm) / 1.65 var(--text-font-family);
+    --button-text-transform: uppercase;
+    --button-letter-spacing: 0.13em;
+
+    /* Font sizes */--text-heading-size-factor: 1.4;
+    --text-h1: max(0.6875rem, clamp(1.375rem, 1.146341463414634rem + 0.975609756097561vw, 2rem) * var(--text-heading-size-factor));
+    --text-h2: max(0.6875rem, clamp(1.25rem, 1.0670731707317074rem + 0.7804878048780488vw, 1.75rem) * var(--text-heading-size-factor));
+    --text-h3: max(0.6875rem, clamp(1.125rem, 1.0335365853658536rem + 0.3902439024390244vw, 1.375rem) * var(--text-heading-size-factor));
+    --text-h4: max(0.6875rem, clamp(1rem, 0.9542682926829268rem + 0.1951219512195122vw, 1.125rem) * var(--text-heading-size-factor));
+    --text-h5: calc(0.875rem * var(--text-heading-size-factor));
+    --text-h6: calc(0.75rem * var(--text-heading-size-factor));
+
+    --text-xs: 0.75rem;
+    --text-sm: 0.8125rem;
+    --text-base: 0.875rem;
+    --text-lg: 1.0rem;
+    --text-xl: 1.125rem;
+
+    /* Rounded variables (used for border radius) */
+    --rounded-full: 9999px;
+    --button-border-radius: 1.0rem;
+    --input-border-radius: 0.625rem;
+
+    /* Box shadow */
+    --shadow-sm: 0 2px 8px rgb(0 0 0 / 0.05);
+    --shadow: 0 5px 15px rgb(0 0 0 / 0.05);
+    --shadow-md: 0 5px 30px rgb(0 0 0 / 0.05);
+    --shadow-block: px px px rgb(var(--text-primary) / 0.0);
+
+    /**
+     * ---------------------------------------------------------------------
+     * OTHER
+     * ---------------------------------------------------------------------
+     */
+
+    --checkmark-svg-url: url(cdn/shop/t/26/assets/checkmarkb99f.svg?v=77552481021870063511770210311);
+    --cursor-zoom-in-svg-url: url(cdn/shop/t/26/assets/cursor-zoom-inf469.svg?v=144155398495041465431770210311);
+  }
+
+  [dir="rtl"]:root {
+    /* RTL support */
+    --transform-logical-flip: -1;
+    --transform-origin-start: right;
+    --transform-origin-end: left;
+  }
+
+  @media screen and (min-width: 700px) {
+    :root {
+      /* Typography (font size) */
+      --text-xs: 0.75rem;
+      --text-sm: 0.8125rem;
+      --text-base: 0.875rem;
+      --text-lg: 1.0rem;
+      --text-xl: 1.25rem;
+
+      /* Spacing settings */
+      --container-gutter: 2rem;
+    }
+  }
+
+  @media screen and (min-width: 1000px) {
+    :root {
+      /* Spacing settings */
+      --container-gutter: 3rem;
+
+      --section-vertical-spacing: 4rem;
+      --section-vertical-spacing-tight: 4rem;
+
+      --section-stack-gap:3rem;
+      --section-stack-gap-tight:3rem;
+    }
+  }:root {/* Overlay used for modal */
+    --page-overlay: 0 0 0 / 0.4;
+
+    /* We use the first scheme background as default */
+    --page-background: ;
+
+    /* Product colors */
+    --on-sale-text: 43 58 52;
+    --on-sale-badge-background: 43 58 52;
+    --on-sale-badge-text: 255 255 255;
+    --sold-out-badge-background: 43 58 52;
+    --sold-out-badge-text: 255 255 255;
+    --custom-badge-background: 43 58 52;
+    --custom-badge-text: 255 255 255;
+    --star-color: 43 58 52;
+
+    /* Status colors */
+    --success-background: 210 214 212;
+    --success-text: 43 58 52;
+    --warning-background: 253 241 224;
+    --warning-text: 237 138 0;
+    --error-background: 243 204 204;
+    --error-text: 203 43 43;
+  }.color-scheme--scheme-1 {
+      /* Color settings */--accent: 43 58 52;
+      --text-color: 255 255 255;
+      --background: 42 59 52 / 1.0;
+      --background-without-opacity: 42 59 52;
+      --background-gradient: ;--border-color: 74 88 82;/* Button colors */
+      --button-background: 43 58 52;
+      --button-text-color: 255 255 255;
+
+      /* Circled buttons */
+      --circle-button-background: 43 58 52;
+      --circle-button-text-color: 199 175 148;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-d4563957de44569836ccef352d3a5db8) + .shopify-section:has(.section-spacing.color-scheme--bg-d4563957de44569836ccef352d3a5db8:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-2 {
+      /* Color settings */--accent: 207 192 173;
+      --text-color: 43 58 52;
+      --background: 255 255 255 / 1.0;
+      --background-without-opacity: 255 255 255;
+      --background-gradient: ;--border-color: 223 225 225;/* Button colors */
+      --button-background: 207 192 173;
+      --button-text-color: 89 103 93;
+
+      /* Circled buttons */
+      --circle-button-background: 0 0 0;
+      --circle-button-text-color: 28 28 28;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-54922f2e920ba8346f6dc0fba343d673) + .shopify-section:has(.section-spacing.color-scheme--bg-54922f2e920ba8346f6dc0fba343d673:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-3 {
+      /* Color settings */--accent: 199 175 148;
+      --text-color: 40 54 24;
+      --background: 255 255 255 / 1.0;
+      --background-without-opacity: 255 255 255;
+      --background-gradient: ;--border-color: 223 225 220;/* Button colors */
+      --button-background: 199 175 148;
+      --button-text-color: 43 58 52;
+
+      /* Circled buttons */
+      --circle-button-background: 199 175 148;
+      --circle-button-text-color: 43 58 52;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-54922f2e920ba8346f6dc0fba343d673) + .shopify-section:has(.section-spacing.color-scheme--bg-54922f2e920ba8346f6dc0fba343d673:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-4 {
+      /* Color settings */--accent: 43 58 52;
+      --text-color: 43 58 52;
+      --background: 255 255 255 / 1.0;
+      --background-without-opacity: 255 255 255;
+      --background-gradient: ;--border-color: 223 225 225;/* Button colors */
+      --button-background: 43 58 52;
+      --button-text-color: 255 255 255;
+
+      /* Circled buttons */
+      --circle-button-background: 255 255 255;
+      --circle-button-text-color: 96 108 56;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-54922f2e920ba8346f6dc0fba343d673) + .shopify-section:has(.section-spacing.color-scheme--bg-54922f2e920ba8346f6dc0fba343d673:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-636ffa97-aba8-4c52-8b3f-c9a8add25d3b {
+      /* Color settings */--accent: 43 58 52;
+      --text-color: 43 58 52;
+      --background: 223 205 183 / 1.0;
+      --background-without-opacity: 223 205 183;
+      --background-gradient: ;--border-color: 196 183 163;/* Button colors */
+      --button-background: 43 58 52;
+      --button-text-color: 199 175 148;
+
+      /* Circled buttons */
+      --circle-button-background: 43 58 52;
+      --circle-button-text-color: 199 175 148;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-9e557dead35d4af006d39851e225d590) + .shopify-section:has(.section-spacing.color-scheme--bg-9e557dead35d4af006d39851e225d590:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-ac5eab3a-60ff-41e1-be4f-2be39a4d5f60 {
+      /* Color settings */--accent: 43 58 52;
+      --text-color: 255 255 255;
+      --background: 0 0 0 / 0.0;
+      --background-without-opacity: 0 0 0;
+      --background-gradient: ;--border-color: 255 255 255;/* Button colors */
+      --button-background: 43 58 52;
+      --button-text-color: 255 255 255;
+
+      /* Circled buttons */
+      --circle-button-background: 43 58 52;
+      --circle-button-text-color: 199 175 148;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-3671eee015764974ee0aef1536023e0f) + .shopify-section:has(.section-spacing.color-scheme--bg-3671eee015764974ee0aef1536023e0f:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-25c2b18d-94ae-48b5-892b-998354f82e8a {
+      /* Color settings */--accent: 43 58 52;
+      --text-color: 255 255 255;
+      --background: 0 0 0 / 0.0;
+      --background-without-opacity: 0 0 0;
+      --background-gradient: ;--border-color: 255 255 255;/* Button colors */
+      --button-background: 43 58 52;
+      --button-text-color: 255 255 255;
+
+      /* Circled buttons */
+      --circle-button-background: 255 255 255;
+      --circle-button-text-color: 199 175 148;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-3671eee015764974ee0aef1536023e0f) + .shopify-section:has(.section-spacing.color-scheme--bg-3671eee015764974ee0aef1536023e0f:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-09672b07-c894-4a8f-9f3b-d2232d01f8b5 {
+      /* Color settings */--accent: 43 58 52;
+      --text-color: 40 54 24;
+      --background: 255 251 247 / 1.0;
+      --background-without-opacity: 255 251 247;
+      --background-gradient: ;--border-color: 223 221 214;/* Button colors */
+      --button-background: 43 58 52;
+      --button-text-color: 255 255 255;
+
+      /* Circled buttons */
+      --circle-button-background: 43 58 52;
+      --circle-button-text-color: 199 175 148;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-4a498bc87c7357f3a7d45301b7705b69) + .shopify-section:has(.section-spacing.color-scheme--bg-4a498bc87c7357f3a7d45301b7705b69:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-40a44927-cb10-4974-bdfb-75d17a6369a9 {
+      /* Color settings */--accent: 116 38 62;
+      --text-color: 116 38 62;
+      --background: 255 255 255 / 1.0;
+      --background-without-opacity: 255 255 255;
+      --background-gradient: ;--border-color: 234 222 226;/* Button colors */
+      --button-background: 116 38 62;
+      --button-text-color: 255 255 255;
+
+      /* Circled buttons */
+      --circle-button-background: 43 58 52;
+      --circle-button-text-color: 199 175 148;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-54922f2e920ba8346f6dc0fba343d673) + .shopify-section:has(.section-spacing.color-scheme--bg-54922f2e920ba8346f6dc0fba343d673:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--scheme-311347e8-6cee-4efe-9ed0-c339d110e15d {
+      /* Color settings */--accent: 43 58 52;
+      --text-color: 255 255 255;
+      --background: 42 59 52 / 1.0;
+      --background-without-opacity: 42 59 52;
+      --background-gradient: ;--border-color: 74 88 82;/* Button colors */
+      --button-background: 43 58 52;
+      --button-text-color: 255 255 255;
+
+      /* Circled buttons */
+      --circle-button-background: 43 58 52;
+      --circle-button-text-color: 199 175 148;
+    }.shopify-section:has(.section-spacing.color-scheme--bg-d4563957de44569836ccef352d3a5db8) + .shopify-section:has(.section-spacing.color-scheme--bg-d4563957de44569836ccef352d3a5db8:not(.bordered-section)) .section-spacing {
+      padding-block-start: 0;
+    }.color-scheme--dialog {
+      /* Color settings */--accent: 207 192 173;
+      --text-color: 43 58 52;
+      --background: 255 255 255 / 1.0;
+      --background-without-opacity: 255 255 255;
+      --background-gradient: ;--border-color: 223 225 225;/* Button colors */
+      --button-background: 207 192 173;
+      --button-text-color: 89 103 93;
+
+      /* Circled buttons */
+      --circle-button-background: 0 0 0;
+      --circle-button-text-color: 28 28 28;
+    }

@@ -1,0 +1,83 @@
+{
+  "announcements": [
+    "FESTIVE OFFER: BUY 1 GET 1. ADD 2 SAREES TO THE CART TO AVAIL THE OFFER."
+  ],
+  "logo": "/assets/images/Gehen_151b8b10-b935-4fce-8b16-2666e07cd96929f3.png",
+  "navItems": [
+    {
+      "label": "All Sarees",
+      "href": "/collections/saree",
+      "children": []
+    },
+    {
+      "label": "Silk",
+      "href": "/collections/pattu-silks-sarees",
+      "children": []
+    },
+    {
+      "label": "Tissue",
+      "href": "/collections/tissue-sarees",
+      "children": []
+    },
+    {
+      "label": "Mulmul",
+      "href": "/collections/mulmul-sarees",
+      "children": []
+    },
+    {
+      "label": "Banarasi",
+      "href": "/collections/banarasi-saree",
+      "children": []
+    },
+    {
+      "label": "Linen",
+      "href": "/collections/linen",
+      "children": []
+    },
+    {
+      "label": "Maheshwari",
+      "href": "/collections/maheshwari",
+      "children": []
+    },
+    {
+      "label": "Dual Shade",
+      "href": "/collections/dual-shade-sarees",
+      "children": []
+    }
+  ],
+  "footerColumns": [
+    {
+      "heading": "Our Policies",
+      "links": [
+        {
+          "label": "Track Order",
+          "href": "https://gehen.ithinklogistics.co.in/"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/policies/terms-of-service"
+        },
+        {
+          "label": "Shipping Policy",
+          "href": "/policies/shipping-policy"
+        },
+        {
+          "label": "Refund Policy",
+          "href": "/policies/refund-policy"
+        },
+        {
+          "label": "Privacy Policy",
+          "href": "/policies/privacy-policy"
+        },
+        {
+          "label": "Contact",
+          "href": "/pages/contact"
+        }
+      ]
+    }
+  ],
+  "footerAbout": {
+    "heading": "About Gehen",
+    "text": "At Gehen, we believe every thread tells a story. As a fast-growing DTC startup, we’re on a mission to bring hand curated elegance to the modern wardrobe. Rooted in tradition and driven by creativity, our experiences have reached homes across India. And guess what? We’re just getting started. And hey — the best part of our story might just include you."
+  }
+}

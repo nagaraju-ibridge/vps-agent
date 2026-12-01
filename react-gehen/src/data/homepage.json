@@ -1,0 +1,297 @@
+{
+  "slides": [
+    {
+      "desktopImage": "/assets/images/festive2_9c0a2c6b-86f7-44d5-afaa-2aab9b5fea8f8ded.png",
+      "mobileImage": "/assets/images/festive2_9c0a2c6b-86f7-44d5-afaa-2aab9b5fea8f8ded.png",
+      "subheading": "",
+      "heading": "",
+      "ctaLabel": "Shop Now",
+      "ctaHref": "/"
+    },
+    {
+      "desktopImage": "/assets/images/festive0ecf.png",
+      "mobileImage": "/assets/images/festive0ecf.png",
+      "subheading": "",
+      "heading": "",
+      "ctaLabel": "Shop Now",
+      "ctaHref": "/"
+    },
+    {
+      "desktopImage": "/assets/images/bann3fdc8.png",
+      "mobileImage": "/assets/images/bann3fdc8.png",
+      "subheading": "",
+      "heading": "",
+      "ctaLabel": "Shop Now",
+      "ctaHref": "/"
+    },
+    {
+      "desktopImage": "/assets/images/bann9732.png",
+      "mobileImage": "/assets/images/bann9732.png",
+      "subheading": "",
+      "heading": "",
+      "ctaLabel": "Shop Now",
+      "ctaHref": "/"
+    }
+  ],
+  "featuredCollections": [
+    {
+      "id": "shopify-section-template--19264252706876__featured_collections_QTUatU",
+      "heading": "New Launches",
+      "subheading": "",
+      "viewAllHref": "/",
+      "productHandles": [
+        "banaras-darbar-cotton-saree",
+        "baavli-maheshwari-cotton-saree",
+        "sunehri-dagar-maheshwari-silk-saree",
+        "raat-ki-rani-maheshwari-silk-saree",
+        "chand-bagh-maheshwari-cotton-silk-saree",
+        "arvani-maheshwari-cotton-silk-saree",
+        "devyani-maheshwari-cotton-silk-saree-1",
+        "kohinoor-maheshwari-cotton-saree"
+      ]
+    },
+    {
+      "id": "shopify-section-template--19264252706876__featured_collections_BLcjm9",
+      "heading": "Banaras Bloom",
+      "subheading": "",
+      "viewAllHref": "/",
+      "productHandles": [
+        "kusum-tussar-silk-banarasi-saree",
+        "piya-pyaari-banarasi-saree",
+        "gulshan-bahaar-banarasi-saree",
+        "banaras-darbar-cotton-saree"
+      ]
+    },
+    {
+      "id": "shopify-section-template--19264252706876__featured_collections_BGgcxj",
+      "heading": "",
+      "subheading": "",
+      "viewAllHref": "/",
+      "productHandles": [
+        "kusum-tussar-silk-banarasi-saree",
+        "piya-pyaari-banarasi-saree",
+        "gulshan-bahaar-banarasi-saree",
+        "banaras-darbar-cotton-saree",
+        "saanjh-ki-bela-banarasi-saree",
+        "mehka-pal-banarasi-saree",
+        "jamuni-gulab-banarasi-cotton-saree",
+        "baavli-maheshwari-cotton-saree",
+        "brick-cotton-saree",
+        "blush-cotton-saree",
+        "midnight-cotton-saree",
+        "black-beauty-cotton-saree",
+        "cherry-cotton-saree",
+        "day-dream-cotton-saree",
+        "first-love-cotton-saree",
+        "peach-cotton-saree"
+      ]
+    }
+  ],
+  "scrollingItems": [
+    "50K+ Customers",
+    "Curated collection",
+    "Premium Fabrics",
+    "Delivering happiness across India",
+    "Free Shipping"
+  ],
+  "collectionListSections": [
+    {
+      "id": "shopify-section-template--19264252706876__collection_list_custom_Cz4a6L",
+      "heading": "Elegantly Yours",
+      "cards": [
+        {
+          "title": "Banarasi",
+          "href": "/collections/banarasi-saree",
+          "image": "/assets/images/20-07-25_Festive73013111346.jpg"
+        },
+        {
+          "title": "Kota Cotton",
+          "href": "/collections/kota-cotton",
+          "image": "/assets/images/Kota_Cotton4126.png"
+        },
+        {
+          "title": "Mulmul",
+          "href": "/collections/mulmul-sarees",
+          "image": "/assets/images/06-07-25_Flow_Campaign7302099ebef.jpg"
+        },
+        {
+          "title": "Cotton",
+          "href": "/collections/cotton-sarees",
+          "image": "/assets/images/Template-01_3_2fbf3478-3c54-4f86-9fff-8eed9b1ac9551300.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shopify-section-template--19264252706876__collection-list",
+      "heading": "Your Favourite Collections",
+      "cards": [
+        {
+          "title": "Tissue Sarees View Sarees",
+          "href": "/collections/tissue-sarees",
+          "image": "/assets/images/A7301572aa91.jpg"
+        },
+        {
+          "title": "New Launch View Sarees",
+          "href": "/collections/new-exclusive-collection",
+          "image": "/assets/images/20-07-25_Festive730143464c9.jpg"
+        },
+        {
+          "title": "Cotton Collection View Sarees",
+          "href": "/collections/cotton-sarees",
+          "image": "/assets/images/A73013693cc0.jpg"
+        },
+        {
+          "title": "Tissue Sarees View Sarees",
+          "href": "/collections/tissue-sarees",
+          "image": "/assets/images/A7301572aa91.jpg"
+        },
+        {
+          "title": "New Launch View Sarees",
+          "href": "/collections/new-exclusive-collection",
+          "image": "/assets/images/20-07-25_Festive730143464c9.jpg"
+        },
+        {
+          "title": "Cotton Collection View Sarees",
+          "href": "/collections/cotton-sarees",
+          "image": "/assets/images/A73013693cc0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shopify-section-template--19264252706876__collection_list_j9iGrL",
+      "heading": "Premium Collection",
+      "cards": [
+        {
+          "title": "Banarasi Saree",
+          "href": "/collections/banarasi-saree",
+          "image": "/assets/images/Banarasia302.png"
+        },
+        {
+          "title": "Maheshwari",
+          "href": "/collections/maheshwari",
+          "image": "/assets/images/24-11-24_Editorial73001548a6e.jpg"
+        },
+        {
+          "title": "Cotton Silk",
+          "href": "/collections/cotton-silk",
+          "image": "/assets/images/Cotton_Silkebb1.jpg"
+        },
+        {
+          "title": "Mulmul Saree",
+          "href": "/collections/mulmul-sarees",
+          "image": "/assets/images/06-07-25_Flow_Campaign7302099ebef.jpg"
+        },
+        {
+          "title": "Banarasi Saree",
+          "href": "/collections/banarasi-saree",
+          "image": "/assets/images/Banarasia302.png"
+        },
+        {
+          "title": "Maheshwari",
+          "href": "/collections/maheshwari",
+          "image": "/assets/images/24-11-24_Editorial73001548a6e.jpg"
+        },
+        {
+          "title": "Cotton Silk",
+          "href": "/collections/cotton-silk",
+          "image": "/assets/images/Cotton_Silkebb1.jpg"
+        },
+        {
+          "title": "Mulmul Saree",
+          "href": "/collections/mulmul-sarees",
+          "image": "/assets/images/06-07-25_Flow_Campaign7302099ebef.jpg"
+        }
+      ]
+    }
+  ],
+  "mediaGridItems": [
+    {
+      "image": "/assets/images/Untitled_Session7300202da5f.jpg",
+      "title": "Linen",
+      "href": "/collections/linen"
+    },
+    {
+      "image": "/assets/images/vh-02c50e.png",
+      "title": "Banarasi",
+      "href": "/collections/banarasi-saree"
+    },
+    {
+      "image": "/assets/images/Untitled_Session7305315_7c1205e9-d3cd-472f-89bc-856ab34f0381cdcc.jpg",
+      "title": "Cotton",
+      "href": "/collections/cotton-sarees"
+    },
+    {
+      "image": "/assets/images/Untitled_Session7300244df61.jpg",
+      "title": "Tissue Cotton",
+      "href": "/collections/tissue-sarees"
+    }
+  ],
+  "imageWithTextOverlay": {
+    "desktopImage": "/assets/images/9by16_logo_slate1e09.png",
+    "mobileImage": "/assets/images/9by16_logo_slate1e09.png",
+    "subheading": "",
+    "heading": "",
+    "text": "Crafted for the Woman Who Values Heritage and Style",
+    "ctaLabel": "Explore Our Collections",
+    "ctaHref": "/collections/all"
+  },
+  "logoList": [
+    {
+      "image": "/assets/images/LBB.f16702673189ed9.png",
+      "alt": "Featured partner"
+    },
+    {
+      "image": "/assets/images/ht-logo2c735.png",
+      "alt": "Featured partner"
+    }
+  ],
+  "imagesWithTextScroll": {
+    "images": [
+      "/assets/images/9by16_logo_slate1e09.png",
+      "/assets/images/DSC06838ccc2.jpg",
+      "/assets/images/27-04-25_Mother_s_Day_Campaign7300368_1_58ae09f9-5f36-4623-8085-cc84faf96785895c.jpg"
+    ],
+    "items": [
+      {
+        "heading": "Luxury You Can Trust",
+        "text": "Celebrate Indian artisanship with sarees selected for superior drape and finish. Your purchase empowers weavers, backed by verified quality, secure payments, simple returns, and fast pan-India shipping, timeless luxury, responsibly made."
+      },
+      {
+        "heading": "For Superior Drape and Finish",
+        "text": "At Gehen, we believe every thread tells a story. We’re on a mission to bring hand curated elegance to the modern wardrobe. Rooted in tradition and driven by creativity, our experiences have reached homes across India. And guess what? We’re just getting started. And hey — the best part of our story might just include you."
+      }
+    ]
+  },
+  "shopTheLook": {
+    "heading": "Look of this Week",
+    "lookImage": "/assets/images/Templat-06_3d0f83a7-ed70-453c-836b-c2db99bee02be01f.jpg",
+    "productHandles": [
+      "rani-cotton-saree"
+    ]
+  },
+  "textWithIcons": [
+    {
+      "heading": "Free shipping pan-India",
+      "text": "Free shipping pan-India"
+    },
+    {
+      "heading": "Bespoke Collection",
+      "text": "Bespoke Collection"
+    },
+    {
+      "heading": "Stamp of Authenticity",
+      "text": "Stamp of Authenticity"
+    },
+    {
+      "heading": "Years of Experience",
+      "text": "Years of Experience"
+    }
+  ],
+  "footerBanner": {
+    "image": "/assets/images/desktop_footer_new4272.png",
+    "heading": "",
+    "text": "",
+    "ctaLabel": "",
+    "ctaHref": "/"
+  }
+}
